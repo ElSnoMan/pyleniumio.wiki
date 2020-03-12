@@ -3,10 +3,21 @@ Welcome to the pyleniumio wiki!
 
 ### Local Python Package
 
-Once you have the `setup.py`, you can create the distribution package using
+Once you have the `setup.py`, you can create the distribution package using `twine`.
 
 ```bash
+# if you don't have twine installed yet
+$ pip install twine
+```
+
+Create the source or binary (wheel) distribution:
+
+```bash
+# source
 $ python setup.py sdist
+
+# wheel
+$ python setup.py bdist_wheel
 ```
 
 This will create a `tar.gz` file which can be installed in any local Python project.
@@ -16,27 +27,16 @@ Place a copy of the tar file in your project and run:
 $ pip install ./Package-1.0.4.tar.gz
 ```
 
-Pylenium is now locally installable.
-
-### Register Package
-
-Register if it's your first time pushing:
-
-```bash
-# this is registering to the testing repo
-$ python setup.py register -r pypitest
-```
-
 ### Upload Package
 
-Install `twine` if you don't already have it:
+Upload to TestPyPi:
 
 ```bash
-pip install twine
+$ twine upload --repository-url https://test.pypi.org/legacy/ dist/*
 ```
 
-Upload the Package using twine:
+Upload to PyPi
 
 ```bash
-$ twine upload -r pypitest -p <redacted> dist/*
+$ twine upload dist/*
 ```
