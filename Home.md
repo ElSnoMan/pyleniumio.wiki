@@ -16,4 +16,27 @@ Place a copy of the tar file in your project and run:
 $ pip install ./Package-1.0.4.tar.gz
 ```
 
-Pylenium is now usable!
+Pylenium is now locally installable.
+
+### Register Package
+
+Register if it's your first time pushing:
+
+```bash
+# this is registering to the testing repo
+$ python setup.py register -r pypitest
+```
+
+### Upload Package
+
+Install `twine` if you don't already have it:
+
+```bash
+pip install twine
+```
+
+Upload the Package using twine:
+
+```bash
+$ twine upload -r pypitest -p <redacted> dist/*
+```
