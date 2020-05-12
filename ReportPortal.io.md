@@ -43,3 +43,7 @@ https://reportportal.io/docs/Deploy-with-Docker
     or
     superadmin\erebus
     ```
+
+# pytest plugin
+
+https://github.com/reportportal/agent-python-pytest
