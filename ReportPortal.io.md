@@ -1,4 +1,4 @@
-# Steps
+# Setup
 
 https://reportportal.io/docs/Deploy-with-Docker
 
